@@ -230,3 +230,137 @@ body {
    font-weight: 600;
    margin-top: 2rem;
  }
+
+
+
+
+  .menu {
+  background-color: var(--beige);
+  text-align: center;
+  padding: 5rem 0;
+}
+
+.menu .handwritten-text {
+  font-family: var(--font-decor);
+  font-size: 1.2rem;
+  color: var(--red);
+  margin-bottom: 0.5rem;
+}
+
+.menu h2 {
+  font-family: var(--font-main);
+  font-size: 2.2rem;
+  color: var(--dark-gray);
+  font-weight: 700;
+  margin-bottom: 2.5rem;
+}
+
+/* === KATEGORİ BUTONLARI === */
+.menu-categories {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 3rem;
+}
+
+.menu-categories button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: white;
+  border: 2px solid transparent;
+  border-radius: 40px;
+  font-family: var(--font-main);
+  font-weight: 600;
+  color: var(--dark-gray);
+  padding: 0.7rem 1.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.menu-categories button:hover {
+  border-color: var(--yellow);
+}
+
+.menu-categories button.active {
+  background-color: var(--dark-gray);
+  color: white;
+}
+
+/* === MENU KARTLARI === */
+.menu-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.8rem;
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.card {
+  background-color: white;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  padding: 1.5rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Görsel */
+.card-media {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 1.2rem;
+}
+
+.card-media img {
+  width: 85%;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.card:hover .card-media img {
+  transform: scale(1.05);
+}
+
+/* Başlık */
+.card-title {
+  font-family: var(--font-main);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--dark-gray);
+  margin-bottom: 0.8rem;
+}
+
+/* Alt Bilgi (puan, yorum, fiyat) */
+.card-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--font-alt);
+  font-size: 0.95rem;
+  color: var(--light-gray);
+}
+
+.card-meta .rating {
+  font-weight: 600;
+  color: var(--dark-gray);
+}
+
+.card-meta .reviews {
+  font-size: 0.9rem;
+}
+
+.card-meta .price {
+  font-weight: 700;
+  color: var(--dark-gray);
+}
